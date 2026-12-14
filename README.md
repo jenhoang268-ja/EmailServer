@@ -206,7 +206,9 @@ Hiển thị thông báo
 - Nhập tiêu đề email.
 - Nhập nội dung email bằng tiếng Việt.
 
-
+<p align="center">
+<img width="754" height="588" alt="Ảnh chạy thử" src="https://github.com/user-attachments/assets/fa464e58-3323-4b26-8f8e-4fa5a5125ac1" />
+</p>
 
 **2. Hiện hoặc ẩn mật khẩu**
 
